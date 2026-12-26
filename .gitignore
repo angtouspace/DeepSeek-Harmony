@@ -1,0 +1,13 @@
+.idea/
+.hvigor/
+oh_modules/
+node_modules/
+build/
+**/build/
+local.properties
+*.iml
+*.log
+*.p12
+*.p7b
+*.cer
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "DeepSeek HarmonyOS module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "DeepSeek"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "DeepSeek"
+    }
+  ]
+}
