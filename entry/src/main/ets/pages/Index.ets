@@ -32,6 +32,7 @@ const PAGE_CSS: string =
   'font-weight:500!important;flex-shrink:0!important;}' +
   '.ds-toggle-button span._6dbc175{display:inline-block!important;white-space:nowrap!important;line-height:20px!important;}' +
   '._2bd7b35{margin-bottom:0px!important;}' +
+  '._9579690,.ad8d4bfc{display:none!important;}' +
   '.ca6d4be1{transition:opacity 0.35s ease-out,transform 0.45s cubic-bezier(0.22,1,0.36,1)!important;}';
 
 const EARLY_UA_SCRIPT: string =
@@ -63,6 +64,7 @@ const EARLY_UA_SCRIPT: string =
   'watchBody();' +
   'document.addEventListener("DOMContentLoaded",function(){watchBody();syncDark();});' +
   'setInterval(syncDark,1500);' +
+  'setInterval(function(){var dl=document.querySelectorAll("._9579690,.ad8d4bfc");for(var j=0;j<dl.length;j++){dl[j].style.setProperty("display","none","important");}},800);' +
   '})()';
 
 class HmBridge {
